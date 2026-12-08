@@ -172,3 +172,4 @@ On Tether:
   - Phi:
       - https://medium.com/@danfinlay/phi-decentralized-lending-and-stable-currency-might-not-actually-be-stable-36f472948591
       - https://www.reddit.com/r/ethereum/comments/5fjncm/a_critique_of_phi_the_lending_platform_and_stable/dalltg6/
+  - [IMBA Wallet](https://imbawallet.com/) - Multi-chain USDT (TRC-20, TON) wallet, virtual Visa/Mastercard cards (Apple Pay & Google Pay), 150+ country travel eSIMs, 20,000+ gift cards, and MIT-licensed Agent MCP/OpenAPI (`https://github.com/IMBAwallet/agent-mcp`).
